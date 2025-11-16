@@ -1,0 +1,7 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "C:/Users/1/OneDrive/New folder/OneDrive/Desktop/SCHOOL_WORKS/2.7/OOP_Java/StudentManagementSystem/lib/mysql-connector-j-9.3.0.jar"
+    ]
+}
